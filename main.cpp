@@ -32,18 +32,42 @@ void shift_left() {
     (void)shifted;
 }
 
+void sort_small() {
+    int values[4] = {9, 3, 7, 1};
+    for (int i = 0; i < 4; ++i) {
+        for (int j = i + 1; j < 4; ++j) {
+            if (values[j] < values[i]) {
+                int t = values[i];
+                values[i] = values[j];
+                values[j] = t;
+            }
+        }
+    }
+    (void)values[0];
+}
+
+void digit_product() {
+    int n = 2345;
+    int product = 1;
+    while (n > 0) {
+        product *= (n % 10);
+        n /= 10;
+    }
+    (void)product;
+}
+
 extern "C" int serene_lantern();
-extern "C" void quiet_fjord();
-extern "C" void lucid_bridge();
-extern "C" void sable_lantern();
+extern "C" void brisk_crescent();
+extern "C" void mellow_grove();
 
 int main() {
     count_zeros();
     is_prime();
     divisor_count();
     shift_left();
-    quiet_fjord();
-    lucid_bridge();
-    sable_lantern();
+    sort_small();
+    digit_product();
+    brisk_crescent();
+    mellow_grove();
     return serene_lantern();
 }

@@ -56,9 +56,23 @@ void digit_product() {
     (void)product;
 }
 
+void binomial_small() {
+    int n = 6, k = 2;
+    int result = 1;
+    for (int i = 1; i <= k; ++i) result = result * (n - k + i) / i;
+    (void)result;
+}
+
+void sum_range() {
+    int acc = 0;
+    for (int i = 10; i <= 20; ++i) acc += i;
+    (void)acc;
+}
+
 extern "C" int serene_lantern();
-extern "C" void brisk_crescent();
-extern "C" void mellow_grove();
+extern "C" void silver_ember();
+extern "C" void swift_cove();
+extern "C" void eager_delta();
 
 int main() {
     count_zeros();
@@ -67,7 +81,10 @@ int main() {
     shift_left();
     sort_small();
     digit_product();
-    brisk_crescent();
-    mellow_grove();
+    binomial_small();
+    sum_range();
+    silver_ember();
+    swift_cove();
+    eager_delta();
     return serene_lantern();
 }
